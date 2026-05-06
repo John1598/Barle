@@ -55,3 +55,4 @@ Al desplegar en el servidor (o inicializar localmente), la aplicación verifica 
    - `npm run start`
 
 ¡Listo! Tu Servidor y tu Frontend conviven en la misma aplicación y responderán al dominio enrutado por Railway.
+# Barley
